@@ -1,0 +1,7 @@
+# Tested on Google Colab (Python 3, T4 GPU). Colab already includes most of these.
+torch
+torchvision
+pillow
+numpy
+matplotlib
+kagglehub
